@@ -24,9 +24,10 @@
 | 12:30 | @hun.tgoods | 롯데월드 × 쿠키런 스위트 윈터 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1230_kr_kc06.zip) |
 | 18:30 | @hun.tgoods | 디즈니 스타라이트 빌리지 성수 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_kr_kp04.zip) |
 | 18:30 | @nextgame.kr | 혼자 하는 감성 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_game_gt23.zip) |
-| 21:00 | @ponde.otaku | 이치방쿠지 포켓몬 30주년 vol.2 재판매 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2100_jp_j07.zip) |
+| 18:30 | @ponde.otaku | 이치방쿠지 봇치 더 록 5탄 · 메이드 피규어 전 상품 공개 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_jp_vj17.zip) |
 | 21:30 | @hun.tgoods | 몬치치 해피 윈터 팝업 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_kr_kn02.zip) |
 | 21:30 | @nextgame.kr | 5년 만든 게임을 AI로 20분 만에 복제 · 개발자 은퇴 선언 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_game_gi02.zip) |
+| 21:30 | @ponde.otaku | 이치방쿠지 포켓몬 30주년 vol.2 재판매 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_jp_j07.zip) |
 
 ## 12/25 (금)
 
@@ -152,9 +153,8 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 메트로배니아 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-06/0106_1830_game_gt28.zip) |
-| 18:30 | @ponde.otaku | 이치방쿠지 봇치 더 록 VOLUME 5 (1/8) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-06/0106_1830_jp_j17.zip) |
+| 21:00 | @ponde.otaku | 시나모롤 25주년 퓨로랜드 1/8 시작 · 굿즈와 메뉴 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-06/0106_2100_jp_jn12.zip) |
 | 21:30 | @nextgame.kr | 5천만 엔 모은 게임, 환불 마감 직후 개발 중단 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-06/0106_2130_game_gi13.zip) |
-| 21:30 | @ponde.otaku | 시나모롤 25주년 퓨로랜드 1/8 시작 · 굿즈와 메뉴 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-06/0106_2130_jp_jn12.zip) |
 
 ## 1/7 (목)
 
