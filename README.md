@@ -25,6 +25,7 @@
 | 18:30 | @hun.tgoods | 디즈니 스타라이트 빌리지 성수 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_kr_kp04.zip) |
 | 18:30 | @nextgame.kr | 혼자 하는 감성 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_game_gt23.zip) |
 | 18:30 | @ponde.otaku | 이치방쿠지 봇치 더 록 5탄 · 메이드 피규어 전 상품 공개 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_1830_jp_vj17.zip) |
+| 20:30 | @hun.tgoods | 해리포터 드라마, 12/25(금) 오후 5시 쿠팡플레이 1·2화 동시 공개 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2030_kr_vh01.zip) |
 | 21:30 | @hun.tgoods | 몬치치 해피 윈터 팝업 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_kr_kn02.zip) |
 | 21:30 | @nextgame.kr | 5년 만든 게임을 AI로 20분 만에 복제 · 개발자 은퇴 선언 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_game_gi02.zip) |
 | 21:30 | @ponde.otaku | 이치방쿠지 포켓몬 30주년 vol.2 재판매 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-24/1224_2130_jp_j07.zip) |
@@ -33,25 +34,24 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 12:30 | @hun.tgoods | [이슈] AGF가 남긴 숙제 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1230_kr_kt02.zip) |
-| 12:30 | @ponde.otaku | 홀로라이브 후와와·모코코 팝업 퍼레이드 예약 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1230_jp_j13.zip) |
+| 12:30 | @hun.tgoods | 치이카와 × 9090 갸루 콜라보 2탄 · 서울 팝업 5일 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1230_kr_vh02.zip) |
+| 12:30 | @ponde.otaku | 바키 밈, 공식이 허락했다 · 2차 이용 가이드라인 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1230_jp_vh03.zip) |
 | 18:30 | @hun.tgoods | 이세계아이돌 REBELS 활동 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1830_kr_kt12.zip) |
 | 18:30 | @nextgame.kr | 크리스마스 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1830_game_gt24.zip) |
 | 18:30 | @ponde.otaku | 이치방쿠지 블루 아카이브 vol.4 드레스 피규어 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_1830_jp_j10.zip) |
 | 21:30 | @hun.tgoods | 몬스터 헌터 오케스트라 한국 첫 공연 · 2/28 경희대 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_2130_kr_kn03.zip) |
-| 21:30 | @nextgame.kr | 에픽 스토어, 팰월드 3일 만에 판매 중단 · 산 사람은 환불+공짜 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_2130_game_gi03.zip) |
+| 21:30 | @nextgame.kr | 호그와트 레거시 90% 할인 · 7,980원 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_2130_game_vh06.zip) |
 | 21:30 | @ponde.otaku | 극장판 원피스 GOD VALLEY 2027년 8월 6일 개봉 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-25/1225_2130_jp_jn01.zip) |
 
 ## 12/26 (토)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 12:30 | @hun.tgoods | [이슈] 프로젝트문 대표 사과 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_1230_kr_kt17.zip) |
 | 18:30 | @hun.tgoods | 캡콤 스토어 서울 팝업 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_1830_kr_kp08.zip) |
 | 18:30 | @nextgame.kr | 3인 이상 협동 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_1830_game_gt44.zip) |
 | 18:30 | @ponde.otaku | 스파이패밀리 가면무도회 팝업 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_1830_jp_j14.zip) |
 | 21:30 | @hun.tgoods | 원피스 무기와라스토어 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_2130_kr_kp10.zip) |
-| 21:30 | @nextgame.kr | 92시간 만에 만렙 찍고 캐릭터 삭제 · 패스 오브 엑자일 2 첫 순교자 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_2130_game_gi04.zip) |
+| 21:30 | @nextgame.kr | 실크송 두 번째 DLC 스틸슬레이어 발표 · 또 무료 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_2130_game_vh07.zip) |
 | 21:30 | @ponde.otaku | 2026 일본 넷 유행어 TOP10 · 2위가 한국 게임 캐릭터 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-26/1226_2130_jp_jn02.zip) |
 
 ## 12/27 (일)
@@ -60,9 +60,10 @@
 |---|---|---|---|---|
 | 18:30 | @hun.tgoods | 슈가슈가룬 팝업 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_kr_kp09.zip) |
 | 18:30 | @nextgame.kr | 한국 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_game_gt29.zip) |
-| 21:00 | @ponde.otaku | 코미케 C109 기업 부스 굿즈 미리보기 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_2100_jp_j15.zip) |
+| 18:30 | @ponde.otaku | 치이카와 30cm 대형 실리콘 조명 3종 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_jp_vh08.zip) |
 | 21:30 | @hun.tgoods | 어벤져스 둠스데이 vs 듄3 · 숫자로 비교 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_2130_kr_kn04.zip) |
 | 21:30 | @nextgame.kr | 더 게임 어워드 2026 결과 · GTA 6 8관왕 + 공개된 신작 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_2130_game_gi05.zip) |
+| 21:30 | @ponde.otaku | 코미케 C109 기업 부스 굿즈 미리보기 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_2130_jp_j15.zip) |
 
 ## 12/28 (월)
 
@@ -79,7 +80,7 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 17:00 | @ponde.otaku | 홍백가합전 애니송 관전 포인트 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1700_jp_j16.zip) |
+| 17:00 | @ponde.otaku | 홍백가합전에 마리오 · 피카츄 · 치이카와가 나온다 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1700_jp_vh05.zip) |
 | 18:30 | @hun.tgoods | 애니사마 서울 2027 첫 개최 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_kr_kt15.zip) |
 | 18:30 | @nextgame.kr | 웃긴 시뮬레이터 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_game_gt45.zip) |
 | 21:30 | @hun.tgoods | 젤다 실사영화 첫 예고편 · 한국이 일본보다 먼저 개봉 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_kr_kn07.zip) |
