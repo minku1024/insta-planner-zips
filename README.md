@@ -58,6 +58,7 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 12:30 | @ponde.otaku | 홍백가합전에 피카츄 · 마리오 · 치이카와, 무대 순서 정리 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1230_jp_vh05.zip) |
 | 18:30 | @hun.tgoods | 슈가슈가룬 팝업 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_kr_kp09.zip) |
 | 18:30 | @nextgame.kr | 한국 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_game_gt29.zip) |
 | 18:30 | @ponde.otaku | 치이카와 30cm 대형 실리콘 조명 3종 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_jp_vh08.zip) |
@@ -80,12 +81,11 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 17:00 | @ponde.otaku | 홍백가합전에 마리오 · 피카츄 · 치이카와가 나온다 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1700_jp_vh05.zip) |
 | 18:30 | @hun.tgoods | 애니사마 서울 2027 첫 개최 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_kr_kt15.zip) |
 | 18:30 | @nextgame.kr | 웃긴 시뮬레이터 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_game_gt45.zip) |
+| 21:00 | @ponde.otaku | 2027년 신작 애니 캘린더 · 카구라바치부터 스파패밀리까지 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2100_jp_jn04.zip) |
 | 21:30 | @hun.tgoods | 젤다 실사영화 첫 예고편 · 한국이 일본보다 먼저 개봉 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_kr_kn07.zip) |
 | 21:30 | @nextgame.kr | 메타크리틱 2026 최악의 게임 TOP 10 · 1위는 29점 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_game_gi07.zip) |
-| 21:30 | @ponde.otaku | 2027년 신작 애니 캘린더 · 카구라바치부터 스파패밀리까지 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_jp_jn04.zip) |
 
 ## 12/30 (수)
 
