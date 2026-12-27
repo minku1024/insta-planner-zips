@@ -59,7 +59,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 12:30 | @ponde.otaku | 홍백가합전에 피카츄 · 마리오 · 치이카와, 무대 순서 정리 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1230_jp_vh05.zip) |
-| 18:30 | @hun.tgoods | 슈가슈가룬 팝업 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_kr_kp09.zip) |
+| 18:30 | @hun.tgoods | 슈가슈가룬 팝업 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_kr_kp09.zip) |
 | 18:30 | @nextgame.kr | 한국 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_game_gt29.zip) |
 | 18:30 | @ponde.otaku | 중국 미니소 치이카와 화복 시리즈, 무림 고수 우사기 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_1830_jp_vm01.zip) |
 | 21:30 | @hun.tgoods | 어벤져스 둠스데이 vs 듄3 · 숫자로 비교 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-27/1227_2130_kr_kn04.zip) |
@@ -104,7 +104,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 새해 첫 게임 추천 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_game_gt30.zip) |
-| 21:00 | @hun.tgoods | 2026 덕질 결산 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
+| 21:00 | @hun.tgoods | 2026 덕질 결산 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
 | 21:00 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_jp_jn06.zip) |
 | 21:30 | @nextgame.kr | 2027년 날짜 미정 기대작 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
 
