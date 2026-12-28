@@ -98,7 +98,7 @@
 | 12:30 | @nextgame.kr | 페이블, 바람피우다 들키면 재산 절반 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1230_game_vi03.zip) |
 | 18:30 | @nextgame.kr | 좀비 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_game_gt41.zip) |
 | 18:30 | @ponde.otaku | 주술회전 완결전 신주쿠, 마지막 전시와 새 굿즈 13종 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_jp_vi08.zip) |
-| 21:00 | @humor.daily.kr | 치킨 튀김옷만 벗겨 먹는 사람 (음식 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_fun_hu04.zip) |
+| 21:00 | @humor.daily.kr | 이렇게 먹는 사람이랑 겸상 가능? (음식 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_fun_hu04.zip) |
 | 21:00 | @hun.tgoods | 명조 띵조 아지트 in 강남, 1/1부터 루시엘 테마 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_kr_vi04.zip) |
 | 21:30 | @nextgame.kr | 숫자로 보는 GTA 6 · 첫날 37억 9천만 달러 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_game_gi08.zip) |
 | 21:30 | @ponde.otaku | 극장판 치이카와 197억 엔 · 새해 특전 5연타 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_jp_jn05.zip) |
@@ -108,7 +108,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 새해 첫 게임 추천 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_game_gt30.zip) |
-| 21:00 | @humor.daily.kr | 호그와트도 못 피한 물가 상승 (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
+| 21:00 | @humor.daily.kr | 25년 사이 호그와트에 무슨 일이? (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
 | 21:00 | @hun.tgoods | 2026 덕질 결산 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
 | 21:00 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_jp_jn06.zip) |
 | 21:30 | @nextgame.kr | 2027년 날짜 미정 기대작 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
