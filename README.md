@@ -74,7 +74,7 @@
 | 18:30 | @hun.tgoods | 천사의 알 4K 국내 최초 개봉 12/30 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_kr_kn05.zip) |
 | 18:30 | @nextgame.kr | 액션 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_game_gt36.zip) |
 | 18:30 | @ponde.otaku | 사이버펑크 엣지러너즈 2 팝업 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_jp_j20.zip) |
-| 21:00 | @humor.daily.kr | 시장님만 몰랐던 고양이 이야기 (고양이 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2100_fun_hu02.zip) |
+| 21:00 | @humor.daily.kr | 시장님만 모르는 고양이의 비밀 (고양이 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2100_fun_hu02.zip) |
 | 21:30 | @hun.tgoods | 세키로 극장판이 TV판 편집본 · 제작위 사과 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_kr_kn06.zip) |
 | 21:30 | @nextgame.kr | 스팀 모드에 악성코드, Brotato 창작마당 업로드 중단 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_game_vi02.zip) |
 | 21:30 | @ponde.otaku | 나가노 마켓 오미야역 팝업 12/30~1/7 · 농담곰 굿즈 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_jp_jn03.zip) |
@@ -86,6 +86,7 @@
 | 18:30 | @hun.tgoods | 애니사마 서울 2027 첫 개최 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_kr_kt15.zip) |
 | 18:30 | @nextgame.kr | 웃긴 시뮬레이터 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_game_gt45.zip) |
 | 18:30 | @ponde.otaku | 치이카와 30cm 대형 실리콘 조명 3종 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_jp_vh08.zip) |
+| 21:00 | @humor.daily.kr | 비둘기 재채기 소리 들어본 적 있어? (요즘 인기 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2100_fun_hu03.zip) |
 | 21:30 | @hun.tgoods | 젤다 실사영화 첫 예고편 · 한국이 일본보다 먼저 개봉 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_kr_kn07.zip) |
 | 21:30 | @nextgame.kr | 메타크리틱 2026 최악의 게임 TOP 10 · 1위는 29점 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_game_gi07.zip) |
 | 21:30 | @ponde.otaku | 2027년 신작 애니 캘린더 · 카구라바치부터 스파패밀리까지 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2130_jp_jn04.zip) |
@@ -97,6 +98,7 @@
 | 12:30 | @nextgame.kr | 페이블, 바람피우다 들키면 재산 절반 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1230_game_vi03.zip) |
 | 18:30 | @nextgame.kr | 좀비 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_game_gt41.zip) |
 | 18:30 | @ponde.otaku | 주술회전 완결전 신주쿠, 마지막 전시와 새 굿즈 13종 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_jp_vi08.zip) |
+| 21:00 | @humor.daily.kr | 치킨 튀김옷만 벗겨 먹는 사람 (음식 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_fun_hu04.zip) |
 | 21:00 | @hun.tgoods | 명조 띵조 아지트 in 강남, 1/1부터 루시엘 테마 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_kr_vi04.zip) |
 | 21:30 | @nextgame.kr | 숫자로 보는 GTA 6 · 첫날 37억 9천만 달러 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_game_gi08.zip) |
 | 21:30 | @ponde.otaku | 극장판 치이카와 197억 엔 · 새해 특전 5연타 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_jp_jn05.zip) |
@@ -106,6 +108,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 새해 첫 게임 추천 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_game_gt30.zip) |
+| 21:00 | @humor.daily.kr | 호그와트도 못 피한 물가 상승 (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
 | 21:00 | @hun.tgoods | 2026 덕질 결산 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
 | 21:00 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_jp_jn06.zip) |
 | 21:30 | @nextgame.kr | 2027년 날짜 미정 기대작 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
