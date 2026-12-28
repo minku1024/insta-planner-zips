@@ -2,7 +2,7 @@
 
 날짜별 게시물 이미지와 캡션이에요. 시간은 한국 시간이에요.
 
-- ZIP 안의 `01.jpg`, `02.jpg` … 순서대로 올리고, 캡션은 `caption.txt`를 그대로 붙여넣으면 돼요.
+- ZIP 안의 `01.jpg`, `02.jpg` … 순서대로 올리고(영상은 `.mp4`), 캡션은 `caption.txt`를 그대로 붙여넣으면 돼요.
 - 자동화용 전체 목록(날짜, 시간, 계정, 캡션, 다운로드 주소): [schedule.json](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/schedule.json)
 
 ## 12/23 (수)
@@ -73,6 +73,7 @@
 | 18:30 | @hun.tgoods | 천사의 알 4K 국내 최초 개봉 12/30 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_kr_kn05.zip) |
 | 18:30 | @nextgame.kr | 액션 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_game_gt36.zip) |
 | 18:30 | @ponde.otaku | 사이버펑크 엣지러너즈 2 팝업 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_1830_jp_j20.zip) |
+| 21:00 | @humor.daily.kr | 요즘 화제인 고양이 모음 10 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2100_fun_hu01.zip) |
 | 21:30 | @hun.tgoods | 세키로 극장판이 TV판 편집본 · 제작위 사과 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_kr_kn06.zip) |
 | 21:30 | @nextgame.kr | 스팀 모드에 악성코드, Brotato 창작마당 업로드 중단 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_game_vi02.zip) |
 | 21:30 | @ponde.otaku | 나가노 마켓 오미야역 팝업 12/30~1/7 · 농담곰 굿즈 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_jp_jn03.zip) |
