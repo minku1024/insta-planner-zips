@@ -167,7 +167,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | FPS 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_1830_game_gt35.zip) |
-| 18:30 | @ponde.otaku | 이치방쿠지 원피스 IMPACT LOG (1/9) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_1830_jp_j18.zip) |
+| 18:30 | @ponde.otaku | 이치방쿠지 원피스 IMPACT LOG (1/9) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_1830_jp_j18.zip) |
 | 21:00 | @hun.tgoods | 산엑스 유니버스 홍대 · 1/10 종료 전 현장 사진 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2100_kr_kn12.zip) |
 | 21:30 | @nextgame.kr | 스팀 데모 축제 2월 취소 · 한 달 신작 1만 1천 개 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2130_game_gi14.zip) |
 | 21:30 | @ponde.otaku | 일본 스티커 대란 봉봉드롭 씰 · 치이카와판 1/8 발매 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2130_jp_jn13.zip) |
@@ -178,7 +178,7 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 퍼즐 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_1830_game_gt26.zip) |
 | 21:00 | @hun.tgoods | 카트라이더 부활 · CBT 신청 1/10까지 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_kr_kn13.zip) |
-| 21:00 | @ponde.otaku | 이치방쿠지 나츠메 우인장 · 고양이 전골 가습기 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_jp_jn14.zip) |
+| 21:00 | @ponde.otaku | 이치방쿠지 나츠메 우인장 · 고양이 전골 가습기 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_jp_jn14.zip) |
 | 21:30 | @nextgame.kr | 7년 동안 못 푼 게임 암호를 AI가 풀었다 · 노이타 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2130_game_gi15.zip) |
 
 ## 1/9 (토)
@@ -228,7 +228,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 레트로 FPS 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-14/0114_1830_game_gt46.zip) |
-| 21:00 | @ponde.otaku | 이치방쿠지 데스노트 · 만화 표지가 피규어로 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-14/0114_2100_jp_jn19.zip) |
+| 21:00 | @ponde.otaku | 이치방쿠지 데스노트 · 만화 표지가 피규어로 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-14/0114_2100_jp_jn19.zip) |
 | 21:30 | @nextgame.kr | 워해머 40,000: 다크 헤러시 소개 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-14/0114_2130_game_g1223.zip) |
 
 ## 1/15 (금)
