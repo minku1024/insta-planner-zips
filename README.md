@@ -78,6 +78,8 @@
 | 21:30 | @hun.tgoods | 세키로 극장판이 TV판 편집본 · 제작위 사과 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_kr_kn06.zip) |
 | 21:30 | @nextgame.kr | 스팀 모드에 악성코드, Brotato 창작마당 업로드 중단 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_game_vi02.zip) |
 | 21:30 | @ponde.otaku | 나가노 마켓 오미야역 팝업 12/30~1/7 · 농담곰 굿즈 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2130_jp_jn03.zip) |
+| 23:00 | @ponde.otaku | 스즈미야 하루히 × 산리오, 하루히가 헬로키티를 안고 왔다 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2300_jp_vb01.zip) |
+| 23:30 | @ponde.otaku | 러키☆스타 새해 팝업, 굿즈 11종 가격과 특전 전부 공개 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-28/1228_2330_jp_vb02.zip) |
 
 ## 12/29 (화)
 
