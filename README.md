@@ -116,7 +116,7 @@
 | 18:30 | @ponde.otaku | 햇볕에 새까맣게 탄 치이카와, 하와이 한정 인형 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_jp_va01.zip) |
 | 21:00 | @humor.daily.kr | 호그와트도 피해 갈 수 없었던 물가 (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
 | 21:00 | @hun.tgoods | 2026 덕질 결산 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
-| 21:30 | @nextgame.kr | 2027년 날짜 미정 기대작 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
+| 21:30 | @nextgame.kr | 2027년에 나오는 기대작 5 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
 | 21:30 | @ponde.otaku | 2026 일본 팬이 뽑은 최고의 애니, 1위가 의외 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_jp_va03.zip) |
 
 ## 1/1 (금)
@@ -136,7 +136,7 @@
 | 18:30 | @nextgame.kr | 짧고 굵은 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_game_gt22.zip) |
 | 18:30 | @ponde.otaku | 1월 이치방쿠지 라인업 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_jp_j19.zip) |
 | 21:00 | @hun.tgoods | 신카이 마코토 신작 창 · 2027년 개봉 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2100_kr_kn10.zip) |
-| 21:30 | @nextgame.kr | 올해 스팀 신작 30%가 한국어 지원 · 5년 만에 2배 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_game_gi18.zip) |
+| 21:30 | @nextgame.kr | 한국 유저가 올해 스팀에서 돈 제일 많이 쓴 게임 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_game_gi18.zip) |
 | 21:30 | @ponde.otaku | 건담베이스 오사카 2/5 오픈, 먼저 들어가는 추첨 1/5부터 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_jp_va05.zip) |
 
 ## 1/3 (일)
@@ -165,8 +165,8 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 덱빌딩 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_1830_game_gt27.zip) |
 | 21:00 | @hun.tgoods | 와일드우드 1/6(수) 개봉, 코렐라인 제작사 7년 만의 신작 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_2100_kr_vi05.zip) |
-| 21:00 | @ponde.otaku | 가정교사 히트맨 리본 신작 애니 제작 결정 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_2100_jp_jn18.zip) |
-| 21:30 | @nextgame.kr | 크레이지 아케이드가 돌아온다 · 크레이지 파크 첫 공개 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_2130_game_gi12.zip) |
+| 21:00 | @ponde.otaku | 가정교사 히트맨 리본 신작 애니 제작 결정 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_2100_jp_jn18.zip) |
+| 21:30 | @nextgame.kr | 크레이지 아케이드가 돌아온다 · 크레이지 파크 첫 공개 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-05/0105_2130_game_gi12.zip) |
 
 ## 1/6 (수)
 
@@ -183,7 +183,7 @@
 | 18:30 | @nextgame.kr | FPS 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_1830_game_gt35.zip) |
 | 18:30 | @ponde.otaku | 이치방쿠지 원피스 IMPACT LOG (1/9) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_1830_jp_j18.zip) |
 | 21:00 | @hun.tgoods | 산엑스 유니버스 홍대 · 1/10 종료 전 현장 사진 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2100_kr_kn12.zip) |
-| 21:30 | @nextgame.kr | 스팀 데모 축제 2월 취소, 6월에 돌아온다 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2130_game_gi14.zip) |
+| 21:30 | @nextgame.kr | 스팀 데모 축제 2월 취소, 6월에 돌아온다 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2130_game_gi14.zip) |
 | 21:30 | @ponde.otaku | 일본 스티커 대란 봉봉드롭 씰 · 치이카와판 1/8 발매 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-07/0107_2130_jp_jn13.zip) |
 
 ## 1/8 (금)
@@ -201,7 +201,7 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 애니풍 액션 RPG | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-09/0109_1830_game_gt39.zip) |
 | 21:00 | @ponde.otaku | 치이카와 프라모델 치이프라, 2인용 자전거까지 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-09/0109_2100_jp_vi09.zip) |
-| 21:30 | @nextgame.kr | GTA 6 PC판 돌린다는 영상, 전부 비공식 · 받으면 위험 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-09/0109_2130_game_gi16.zip) |
+| 21:30 | @nextgame.kr | GTA 6 PC판 돌린다는 영상, 전부 비공식 · 받으면 위험 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-09/0109_2130_game_gi16.zip) |
 
 ## 1/10 (일)
 
@@ -209,14 +209,14 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 그림 같은 인디 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-10/0110_1830_game_gt40.zip) |
 | 21:00 | @ponde.otaku | 넷플릭스 원피스 리메이크 THE ONE PIECE 2/4 공개 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-10/0110_2100_jp_jn15.zip) |
-| 21:30 | @nextgame.kr | 마동석 주연 게임 만들던 용과 같이 아버지, 5년 만에 스튜디오 해산 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-10/0110_2130_game_gi17.zip) |
+| 21:30 | @nextgame.kr | 마동석 주연 게임 만들던 용과 같이 아버지, 5년 만에 스튜디오 해산 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-10/0110_2130_game_gi17.zip) |
 
 ## 1/11 (월)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | SF 우주 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-11/0111_1830_game_gt42.zip) |
-| 21:00 | @hun.tgoods | 청춘 돼지 완결편 1/13 메가박스 개봉 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-11/0111_2100_kr_kn14.zip) |
+| 21:00 | @hun.tgoods | 청춘 돼지 완결편 1/13 메가박스 개봉 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-11/0111_2100_kr_kn14.zip) |
 | 21:00 | @ponde.otaku | 한국 게임 스피키 넨도로이드 예약 1/13까지 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-11/0111_2100_jp_jn10.zip) |
 | 21:30 | @nextgame.kr | 1월 중순~말 신작 게임 캘린더 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-11/0111_2130_game_gi20.zip) |
 
@@ -225,7 +225,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 동물 주인공 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-12/0112_1830_game_gt43.zip) |
-| 21:00 | @hun.tgoods | 요네즈 켄시 1월 내한 3days | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-12/0112_2100_kr_kt16.zip) |
+| 21:00 | @hun.tgoods | 요네즈 켄시 1/14부터 내한 3일 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-12/0112_2100_kr_kt16.zip) |
 | 21:00 | @ponde.otaku | 마이멜로디 무료 전시 · 긴자 1/14~1/24 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-12/0112_2100_jp_jn17.zip) |
 | 21:30 | @nextgame.kr | 무한대 ANANTA 1/15 출시 · 서브컬처판 GTA | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-12/0112_2130_game_gi19.zip) |
 
@@ -249,8 +249,8 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 18:30 | @nextgame.kr | 2027년 2월 신작 발매 캘린더 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_1830_game_g1224.zip) |
-| 21:00 | @hun.tgoods | 명일방주 애니 오케스트라 콘서트 서울 2/13 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_2100_kr_kn15.zip) |
+| 18:30 | @nextgame.kr | 2027년 2월에 나오는 대작 7개 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_1830_game_g1224.zip) |
+| 21:00 | @hun.tgoods | 명일방주 애니 오케스트라 콘서트 서울 2/13 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_2100_kr_kn15.zip) |
 | 21:00 | @ponde.otaku | 프리렌 × 시마 스페인 마을, 힘멜 동상과 콜라보 메뉴 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_2100_jp_vi10.zip) |
 | 21:30 | @nextgame.kr | 메트로이드 라베너스 · 1/28 스위치2 독점 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-15/0115_2130_game_gi22.zip) |
 
@@ -276,14 +276,14 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 페르소나 4 리바이벌 소개 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-18/0118_1830_game_g1228.zip) |
 | 21:00 | @hun.tgoods | 극장판 약사의 혼잣말 : 망비의 비보, 1/20(수) 한국 개봉 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-18/0118_2100_kr_vi06.zip) |
-| 21:00 | @ponde.otaku | 림버스 컴퍼니 대형 인형 이상 · 돈키호테 예약 1/20까지 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-18/0118_2100_jp_jn11.zip) |
+| 21:00 | @ponde.otaku | 림버스 컴퍼니 40cm 인형 이상 · 돈키호테 예약 1/20까지 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-18/0118_2100_jp_jn11.zip) |
 | 21:30 | @nextgame.kr | 카리아의 아틀리에 소개 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-18/0118_2130_game_g1230.zip) |
 
 ## 1/19 (화)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
-| 21:00 | @hun.tgoods | 극장판 브레드이발소 1/21 개봉 · 한국 애니 | 3장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-19/0119_2100_kr_kn16.zip) |
+| 21:00 | @hun.tgoods | 극장판 브레드이발소 1/21 개봉 · 한국 애니 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-19/0119_2100_kr_kn16.zip) |
 | 21:00 | @nextgame.kr | 페이블 소개 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-19/0119_2100_game_g1229.zip) |
 
 ## 1/20 (수)
