@@ -135,6 +135,7 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 짧고 굵은 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_game_gt22.zip) |
 | 18:30 | @ponde.otaku | 1월 이치방쿠지 라인업 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_jp_j19.zip) |
+| 21:00 | @humor.daily.kr | 허스키가 시베리아로 못 돌아가는 이유 (강아지 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2100_fun_hu07.zip) |
 | 21:00 | @hun.tgoods | 신카이 마코토 신작 창 · 2027년 개봉 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2100_kr_kn10.zip) |
 | 21:30 | @nextgame.kr | 한국 유저가 올해 스팀에서 돈 제일 많이 쓴 게임 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_game_gi18.zip) |
 | 21:30 | @ponde.otaku | 건담베이스 오사카 2/5 오픈, 먼저 들어가는 추첨 1/5부터 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_jp_va05.zip) |
@@ -145,6 +146,7 @@
 |---|---|---|---|---|
 | 18:30 | @nextgame.kr | 경영 시뮬 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1830_game_gt32.zip) |
 | 18:30 | @ponde.otaku | 일본 맥도날드 × 귀멸의 칼날 피규어 · 추첨 판매 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1830_jp_jn08.zip) |
+| 21:00 | @humor.daily.kr | 적설량을 포메 엉덩이로 잰다고? (추운 날 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2100_fun_hu08.zip) |
 | 21:00 | @hun.tgoods | 스파이패밀리 가면무도회 팝업 · 합정·서면 1/6까지 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2100_kr_kn17.zip) |
 | 21:30 | @nextgame.kr | 스팀 겨울 세일 마지막 · 역대 최고 할인 8선 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2130_game_gi10.zip) |
 | 21:30 | @ponde.otaku | 유니클로 포켓몬 UT 생태 도감 디자인, 점프 만화 UT도 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2130_jp_va06.zip) |
