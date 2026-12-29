@@ -98,58 +98,83 @@
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 09:00 | @humor.daily.kr | 과장님 혼잣말에 신입이 사과한 이유 (신입사원 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_0900_fun_hu27.zip) |
+| 12:00 | @humor.daily.kr | 영양사 쌤 두 분이 싸우면 급식이 이렇게 된다 (급식 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1200_fun_hu26.zip) |
 | 12:30 | @nextgame.kr | 페이블, 바람피우다 들키면 재산 절반 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1230_game_vi03.zip) |
 | 12:30 | @ponde.otaku | 주술회전 완결전 신주쿠, 마지막 전시와 새 굿즈 13종 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1230_jp_vi08.zip) |
+| 15:00 | @humor.daily.kr | 이 트리 가까이 가면 숨을 쉰다고? (동물 모음) | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1500_fun_hu24.zip) |
+| 18:00 | @humor.daily.kr | 소원대로 PS5 받은 애 표정이 왜 이래? (크리스마스 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1800_fun_hu23.zip) |
 | 18:30 | @nextgame.kr | 좀비 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_game_gt41.zip) |
 | 18:30 | @ponde.otaku | 극장판 치이카와 197억 엔 · 새해 특전 5연타 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_1830_jp_jn05.zip) |
 | 21:00 | @humor.daily.kr | 이렇게 먹는 사람이랑 겸상 가능? (음식 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_fun_hu04.zip) |
 | 21:00 | @hun.tgoods | 명조 띵조 아지트 in 강남, 1/1부터 루시엘 테마 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_kr_vi04.zip) |
 | 21:30 | @nextgame.kr | 숫자로 보는 GTA 6 · 첫날 37억 9천만 달러 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_game_gi08.zip) |
 | 21:30 | @ponde.otaku | 루피 옆자리에 앉는 원피스 신칸센, 8호차 통째로 개조 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_jp_va04.zip) |
+| 23:00 | @humor.daily.kr | 대청소가 절대 안 끝나는 이유 1위는? (대청소 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2300_fun_hu25.zip) |
 
 ## 12/31 (목)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 09:00 | @humor.daily.kr | 회사에서 욕한 적 없는데 욕했다고 혼난 이유 (회사 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_0900_fun_hu28.zip) |
+| 12:00 | @humor.daily.kr | 이 상자에 들어 있던 딱 하나는 뭐였을까? (택배 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1200_fun_hu29.zip) |
 | 12:30 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1230_jp_jn06.zip) |
+| 15:00 | @humor.daily.kr | 어젯밤 내 눈사람을 훔쳐 간 사람 (눈사람 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1500_fun_hu30.zip) |
+| 18:00 | @humor.daily.kr | 아빠를 울린 카톡의 진짜 내용 (톡 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1800_fun_hu31.zip) |
 | 18:30 | @nextgame.kr | 새해 첫 게임 추천 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_game_gt30.zip) |
 | 18:30 | @ponde.otaku | 햇볕에 새까맣게 탄 치이카와, 하와이 한정 인형 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_jp_va01.zip) |
 | 21:00 | @humor.daily.kr | 호그와트도 피해 갈 수 없었던 물가 (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
 | 21:00 | @hun.tgoods | 2026 덕질 결산 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
 | 21:30 | @nextgame.kr | 2027년에 나오는 기대작 5 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_game_g1231.zip) |
 | 21:30 | @ponde.otaku | 2026 일본 팬이 뽑은 최고의 애니, 1위가 의외 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2130_jp_va03.zip) |
+| 23:00 | @humor.daily.kr | 12월 31일 밤 10시 반에 그 사람이 일찍 온 이유 (훈훈한 글 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2300_fun_hu32.zip) |
 
 ## 1/1 (금)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 09:00 | @humor.daily.kr | 귤만 올리면 완성되는 햄스터가 있다고? (새해 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_0900_fun_hu33.zip) |
+| 12:00 | @humor.daily.kr | 이 중에 4개 이상 알면 나이가 들통난다 (나이 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_1200_fun_hu34.zip) |
+| 15:00 | @humor.daily.kr | 빵집에서 아빠 지갑을 여는 아기의 기술 (가족 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_1500_fun_hu35.zip) |
+| 18:00 | @humor.daily.kr | 짜장 시켰는데 냉면이 왔다, 천 원 더 낼래? (골라봐 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_1800_fun_hu36.zip) |
 | 18:30 | @nextgame.kr | 저사양 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_1830_game_gt31.zip) |
 | 21:00 | @humor.daily.kr | AI한테 내 얼굴을 그려 달라고 했더니 (AI 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_2100_fun_hu06.zip) |
 | 21:00 | @hun.tgoods | 이토 준지 × 산리오 팝업 · 1/3 종료 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_2100_kr_kn09.zip) |
 | 21:00 | @ponde.otaku | 실사 젤다의 전설 첫 영상 공개 · 일본 4월 29일 개봉 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_2100_jp_jn07.zip) |
 | 21:30 | @nextgame.kr | 스팀 어워드 2026 투표 마감 1/3 · 붉은사막 GOTY 후보 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_2130_game_gi09.zip) |
+| 23:00 | @humor.daily.kr | 저 구멍에서 누가 나를 보고 있었다 (고양이 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-01/0101_2300_fun_hu37.zip) |
 
 ## 1/2 (토)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 09:00 | @humor.daily.kr | 올겨울 고타쓰에 못 들어간 진짜 이유 (고양이 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_0900_fun_hu41.zip) |
+| 12:00 | @humor.daily.kr | 수능 도시락 메뉴가 이거라고? (도시락 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1200_fun_hu39.zip) |
+| 15:00 | @humor.daily.kr | 초2 국어 시험 10번 문제, 몇 번 찍을래? (학교 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1500_fun_hu42.zip) |
+| 18:00 | @humor.daily.kr | 세일하는 푸마 패딩 로고가 좀 이상해 (쇼핑 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1800_fun_hu38.zip) |
 | 18:30 | @nextgame.kr | 짧고 굵은 게임 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_game_gt22.zip) |
 | 18:30 | @ponde.otaku | 1월 이치방쿠지 라인업 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_1830_jp_j19.zip) |
 | 21:00 | @humor.daily.kr | 허스키가 시베리아로 못 돌아가는 이유 (강아지 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2100_fun_hu07.zip) |
 | 21:00 | @hun.tgoods | 신카이 마코토 신작 창 · 2027년 개봉 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2100_kr_kn10.zip) |
 | 21:30 | @nextgame.kr | 한국 유저가 올해 스팀에서 돈 제일 많이 쓴 게임 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_game_gi18.zip) |
 | 21:30 | @ponde.otaku | 건담베이스 오사카 2/5 오픈, 먼저 들어가는 추첨 1/5부터 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2130_jp_va05.zip) |
+| 23:00 | @humor.daily.kr | 치이카와를 전기장판에 올려두면 생기는 일 (굿즈 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-02/0102_2300_fun_hu40.zip) |
 
 ## 1/3 (일)
 
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
+| 09:00 | @humor.daily.kr | 집에 불낸 범인을 못 혼낸 이유 (강아지 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_0900_fun_hu47.zip) |
+| 12:00 | @humor.daily.kr | 치킨 사면 무가 공짜, 근데 어떤 무? (음식 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1200_fun_hu45.zip) |
+| 15:00 | @humor.daily.kr | 별점 5점인데 사진은 왜 이렇게 처참해? (중고거래·후기 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1500_fun_hu43.zip) |
+| 18:00 | @humor.daily.kr | 50만 원으로 일본을 다녀오는 방법 (덕후 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1800_fun_hu44.zip) |
 | 18:30 | @nextgame.kr | 경영 시뮬 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1830_game_gt32.zip) |
 | 18:30 | @ponde.otaku | 일본 맥도날드 × 귀멸의 칼날 피규어 · 추첨 판매 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_1830_jp_jn08.zip) |
 | 21:00 | @humor.daily.kr | 적설량을 포메 엉덩이로 잰다고? (추운 날 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2100_fun_hu08.zip) |
 | 21:00 | @hun.tgoods | 스파이패밀리 가면무도회 팝업 · 합정·서면 1/6까지 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2100_kr_kn17.zip) |
 | 21:30 | @nextgame.kr | 스팀 겨울 세일 마지막 · 역대 최고 할인 8선 | 4장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2130_game_gi10.zip) |
 | 21:30 | @ponde.otaku | 유니클로 포켓몬 UT 생태 도감 디자인, 점프 만화 UT도 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2130_jp_va06.zip) |
+| 23:00 | @humor.daily.kr | 이불 밑에 들어간 사람이 어디로 갔을까? (강아지 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-03/0103_2300_fun_hu46.zip) |
 
 ## 1/4 (월)
 
