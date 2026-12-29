@@ -86,7 +86,7 @@
 | 시간 | 계정 | 게시물 | 이미지 | 다운로드 |
 |---|---|---|---|---|
 | 12:30 | @ponde.otaku | 치이카와 30cm 대형 실리콘 조명 3종 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1230_jp_vh08.zip) |
-| 18:30 | @hun.tgoods | 애니사마 서울 2027 첫 개최 | 2장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_kr_kt15.zip) |
+| 18:30 | @hun.tgoods | 애니사마 서울 티켓 5만 원 인하, 이미 샀으면 1/8까지 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_kr_kt15.zip) |
 | 18:30 | @nextgame.kr | 웃긴 시뮬레이터 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_game_gt45.zip) |
 | 18:30 | @ponde.otaku | 2027년 신작 애니 캘린더 · 카구라바치부터 스파패밀리까지 | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_1830_jp_jn04.zip) |
 | 21:00 | @humor.daily.kr | 비둘기 재채기 소리 들어본 적 있어? (요즘 인기 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-29/1229_2100_fun_hu03.zip) |
