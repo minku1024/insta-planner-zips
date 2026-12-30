@@ -119,11 +119,11 @@
 |---|---|---|---|---|
 | 12:00 | @humor.daily.kr | 회사에서 욕한 적 없는데 욕했다고 혼난 이유 (회사 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1200_fun_hu28.zip) |
 | 12:00 | @humor.daily.kr | 이 상자에 들어 있던 딱 하나는 뭐였을까? (택배 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1200_fun_hu29.zip) |
-| 12:30 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1230_jp_jn06.zip) |
+| 12:30 | @ponde.otaku | 햇볕에 새까맣게 탄 치이카와, 하와이 한정 인형 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1230_jp_va01.zip) |
 | 18:00 | @humor.daily.kr | 어젯밤 내 눈사람을 훔쳐 간 사람 (눈사람 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1800_fun_hu30.zip) |
 | 18:00 | @humor.daily.kr | 아빠를 울린 카톡의 진짜 내용 (톡 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1800_fun_hu31.zip) |
 | 18:30 | @nextgame.kr | 새해 첫 게임 추천 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_game_gt30.zip) |
-| 18:30 | @ponde.otaku | 햇볕에 새까맣게 탄 치이카와, 하와이 한정 인형 | 6장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_jp_va01.zip) |
+| 18:30 | @ponde.otaku | 기시모토가 12년 만에 직접 그리는 나루토 신작 SHADOW RISING | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_1830_jp_jn06.zip) |
 | 21:00 | @humor.daily.kr | 호그와트도 피해 갈 수 없었던 물가 (웃긴 글 모음) | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu05.zip) |
 | 21:00 | @humor.daily.kr | 12월 31일 밤 10시 반에 그 사람이 일찍 온 이유 (훈훈한 글 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_fun_hu32.zip) |
 | 21:00 | @hun.tgoods | 2026 덕질 결산 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-31/1231_2100_kr_kt18.zip) |
