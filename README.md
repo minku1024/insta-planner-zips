@@ -111,6 +111,7 @@
 | 21:00 | @hun.tgoods | 명조 띵조 아지트 in 강남, 1/1부터 루시엘 테마 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2100_kr_vi04.zip) |
 | 21:30 | @nextgame.kr | 숫자로 보는 GTA 6 · 첫날 37억 9천만 달러 | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_game_gi08.zip) |
 | 21:30 | @ponde.otaku | 루피 옆자리에 앉는 원피스 신칸센, 8호차 통째로 개조 | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2130_jp_va04.zip) |
+| 22:00 | @hun.tgoods | 판교에 메타몽이 온다 · 포코피아 팝업 1/2~1/14 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2200_kr_kn20.zip) |
 | 23:00 | @humor.daily.kr | 대청소가 절대 안 끝나는 이유 1위는? (대청소 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2026-12-30/1230_2300_fun_hu25.zip) |
 
 ## 12/31 (목)
