@@ -285,7 +285,7 @@
 | 18:30 | @hun.tgoods | 힘내라 나카무라 군 카페 · 이번 주말 끝 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_1830_kr_nk10.zip) |
 | 18:30 | @ponde.otaku | 마슈 MBTI를 공식이 발표했다, 마슐 3기 | 8장 · [릴스 표지](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/reel_cover_nj10.jpg) | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_1830_jp_nj10.zip) |
 | 20:00 | @nextgame.kr | 카트라이더 부활 · CBT 신청 1/10까지 | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2000_game_kn13.zip) |
-| 21:00 | @humor.daily.kr | 내비를 믿지 말라는 산길이 있다 (간판 모음) | 9장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_fun_hu13.zip) |
+| 21:00 | @humor.daily.kr | 내비를 믿지 말라는 산길이 있다 (간판 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_fun_hu13.zip) |
 | 21:00 | @humor.daily.kr | 판다한테 바구니를 주면 어떻게 될까? (겨울 동물 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2100_fun_hu82.zip) |
 | 21:30 | @hun.tgoods | 럭키독1 그라떼 · 홍대 · 잠실롯데 | 7장 · [릴스 표지](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/reel_cover_nk17.jpg) | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2130_kr_nk17.zip) |
 | 21:30 | @ponde.otaku | 이치방쿠지 나츠메 우인장 · 고양이 전골 가습기 | 10장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-08/0108_2130_jp_jn14.zip) |
@@ -365,7 +365,7 @@
 |---|---|---|---|---|
 | 12:00 | @humor.daily.kr | 대학 이름을 할머니한테 물어봤더니 (할머니 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1200_fun_hu90.zip) |
 | 12:00 | @humor.daily.kr | 양모펠트에 ‘실패’를 붙여서 검색하면 (양모펠트 모음) | 7장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1200_fun_hu114.zip) |
-| 18:00 | @humor.daily.kr | 성인 72%가 틀렸다는 초등 문제 (시험 문제 모음) | 5장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1800_fun_hu97.zip) |
+| 18:00 | @humor.daily.kr | 성인 72%가 틀렸다는 초등 문제 (시험 문제 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1800_fun_hu97.zip) |
 | 18:00 | @humor.daily.kr | 같은 개 맞아요? (강아지 미용 모음) | 8장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1800_fun_hu122.zip) |
 | 18:30 | @nextgame.kr | 레이싱 게임 특집 | 11장 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_1830_game_gt37.zip) |
 | 21:00 | @humor.daily.kr | 햄스터도 자면서 이를 간다고? (작은 동물 모음) | 릴스 영상 1개 | [ZIP 받기](https://raw.githubusercontent.com/minku1024/insta-planner-zips/main/2027-01-13/0113_2100_fun_hu18.zip) |
